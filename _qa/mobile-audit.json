@@ -1,0 +1,93 @@
+{
+ "nahoum": {
+  "vw": 375,
+  "small": [
+   "A Skip to content 133x38",
+   "A Nahoum & Sons 144x31",
+   "A Visit 29x40",
+   "A Directions 87x36"
+  ],
+  "clipped": [],
+  "tiny": [],
+  "h1": 1,
+  "scrollX": 375
+ },
+ "surya": {
+  "vw": 375,
+  "small": [
+   "A Skip to content 131x38",
+   "A \u0d38\u0d42\u0d30\u0d4d\u0d2f Book House 136x35",
+   "A Visit 28x41",
+   "A Call the shop 104x38",
+   "A 098471 24217 98x16"
+  ],
+  "clipped": [],
+  "tiny": [],
+  "h1": 1,
+  "scrollX": 375
+ },
+ "clay7": {
+  "vw": 375,
+  "small": [
+   "A Skip to content 133x38",
+   "A Clay7Studio 112x32",
+   "A Visit 31x41",
+   "A Book a place 108x38",
+   "A 091670 68592 102x20"
+  ],
+  "clipped": [],
+  "tiny": [
+   "11px Fig. 01 \u2014 cup, stone",
+   "11px \u2300 82 \u00d7 h 94 mm",
+   "11px Week one",
+   "11px Weeks two to four",
+   "11px Weeks five to six",
+   "11px Weeks seven to eight"
+  ],
+  "h1": 1,
+  "scrollX": 375
+ },
+ "dancehouse": {
+  "vw": 375,
+  "small": [
+   "A Skip to content 129x38",
+   "A Indore Dance House 143x29",
+   "A The floor 55x39",
+   "A Timetable 62x39",
+   "A Visit 27x39",
+   "A Book a trial 99x38",
+   "A 091091 02082 97x17"
+  ],
+  "clipped": [
+   "SPAN Pause"
+  ],
+  "tiny": [],
+  "h1": 1,
+  "scrollX": 375
+ },
+ "ayurveda": {
+  "vw": 375,
+  "small": [
+   "A Skip to content 134x39",
+   "A Shri Shiv Shakti Ayurv 218x32",
+   "A The three 59x40",
+   "A Prakriti check 88x40",
+   "A Treatments 73x40",
+   "A Visit 29x40",
+   "A Book a consultation 148x38",
+   "INPUT  18x18"
+  ],
+  "clipped": [],
+  "tiny": [],
+  "h1": 1,
+  "scrollX": 375
+ },
+ "index": {
+  "vw": 375,
+  "small": [],
+  "clipped": [],
+  "tiny": [],
+  "h1": 1,
+  "scrollX": 375
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "nahoum": [],
+ "surya": [
+  {
+   "t": "Call the shop",
+   "size": 14,
+   "ratio": 3.9,
+   "need": 4.5
+  },
+  {
+   "t": "Ask for a book",
+   "size": 15,
+   "ratio": 3.9,
+   "need": 4.5
+  },
+  {
+   "t": "\u0d2c\u0d3e\u0d32\u0d4d\u0d2f\u0d15\u0d3e\u0d32\u0d38\u0d16\u0d3f",
+   "size": 18,
+   "ratio": 3.8,
+   "need": 4.5
+  },
+  {
+   "t": "Basheer",
+   "size": 10,
+   "ratio": 3.8,
+   "need": 4.5
+  },
+  {
+   "t": "optional",
+   "size": 13,
+   "ratio": 4.1,
+   "need": 4.5
+  }
+ ],
+ "clay7": [
+  {
+   "t": "7",
+   "size": 18,
+   "ratio": 1.9,
+   "need": 4.5
+  }
+ ],
+ "dancehouse": [
+  {
+   "t": "like you",
+   "size": 176,
+   "ratio": 1,
+   "need": 3
+  },
+  {
+   "t": "Closes 9:30 pm. Timetable is",
+   "size": 12,
+   "ratio": 4.1,
+   "need": 4.5
+  },
+  {
+   "t": "Studio",
+   "size": 15,
+   "ratio": 4.1,
+   "need": 4.5
+  }
+ ],
+ "ayurveda": [
+  {
+   "t": "\u0935\u093e\u0924",
+   "size": 20,
+   "ratio": 3.8,
+   "need": 4.5
+  }
+ ],
+ "index": []
+}
