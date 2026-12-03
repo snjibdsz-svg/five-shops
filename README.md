@@ -1,5 +1,7 @@
 # Five shops, five websites
 
+**Live: https://snjibdsz-svg.github.io/five-shops/**
+
 Spec work for five businesses in India whose Google Maps listing has no website. Each site is a single hand-written page: HTML, CSS, and a few lines of JavaScript. No framework, no build step, no stock photography, no analytics.
 
 Open `index.html` for the hub, or each folder directly:
